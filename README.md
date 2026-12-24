@@ -1,16 +1,18 @@
-## Hi there 👋
+## Hi there 👋  
+I'm @simonemascarino
+
+---
+
+- I'm currently working with `Java` , `C` and `SQL`
+- I'm developing small programs meant to learn those coding languages
+- I'm also working on an easy `Minecraft mod`
+
+---
+
+How to contact me:  
+- 📷 Instagram [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/simone.masca_?utm_source=qr&fqnt=Y3Breno5dXhyM3Nj)
+- 📩 E-mail masca.simone@outlook.it
+
 
 <!--
-**simonemascarino/simonemascarino** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+This is a special repository because its `README.md` (this file) appears on the GitHub profile.
