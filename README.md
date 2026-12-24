@@ -10,7 +10,7 @@ I'm @simonemascarino
 ---
 
 How to contact me:  
-- 📷 Instagram [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/simone.masca_?utm_source=qr&fqnt=Y3Breno5dXhyM3Nj)
+- 📷 Instagram [![account](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/simone.masca_?utm_source=qr&fqnt=Y3Breno5dXhyM3Nj)
 - 📩 E-mail masca.simone@outlook.it
 
 
